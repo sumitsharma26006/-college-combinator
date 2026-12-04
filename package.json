@@ -1,0 +1,12 @@
+{
+  "name": "college-admission-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "College Admission Website with separate Python FastAPI backend and React frontend, runnable separately or together",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "install:frontend": "npm --prefix frontend install"
+  }
+}
