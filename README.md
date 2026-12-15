@@ -1,6 +1,6 @@
-# College Admission Portal (Python Backend + React Frontend)
+## College Admission Portal (Python Backend + React Frontend)
 
-A complete college admission website with a **separate Python FastAPI backend**, a **separate React + Vite frontend**, root scripts to run both together, and built-in support to connect your own personal **SQLite, PostgreSQL, MySQL, or MongoDB** database.
+#A complete college admission website with a **separate Python FastAPI backend**, a **separate React + Vite frontend**, root scripts to run both together, and built-in support to connect your own personal **SQLite, PostgreSQL, MySQL, or MongoDB** database.
 
 ## Project Structure
 
